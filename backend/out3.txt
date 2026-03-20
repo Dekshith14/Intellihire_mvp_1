@@ -1,0 +1,4 @@
+Testing C++
+{'stdout': '10\n', 'stderr': '', 'returncode': 0}
+Testing Java
+{'stdout': '10\n', 'stderr': '', 'returncode': 0}

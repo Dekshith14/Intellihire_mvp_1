@@ -1,0 +1,31 @@
+# IntelliHire Local Backend — Python Dependencies
+# Tested with Python 3.14
+# Install: pip install -r requirements.txt
+
+# FastAPI core (already present)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# Database (async)
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.31.0
+
+# Auth
+bcrypt>=4.0.0
+PyJWT>=2.10.0
+
+# Pydantic settings (.env loading)
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+email-validator>=2.2.0
+
+# HTTP client (Ollama + Piston)
+httpx>=0.28.0
+
+# Document Parsing
+python-docx
+PyMuPDF
+python-multipart
+
+# DB migrations (optional)
+alembic>=1.14.0

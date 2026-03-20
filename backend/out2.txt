@@ -1,0 +1,24 @@
+Compiling C++...
+test_sfinae.cpp: In function 'int main()':
+test_sfinae.cpp:43:36: error: cannot convert 'std::vector<int>' to 'int'
+   43 |         _print_result(sol.solution(input));
+      |                                    ^~~~~
+      |                                    |
+      |                                    std::vector<int>
+test_sfinae.cpp:13:22: note:   initializing argument 1 of 'int Solution::solution(int)'
+   13 |     int solution(int x) {
+      |                  ~~~~^
+test_sfinae.cpp:46:36: error: cannot convert 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'int'
+   46 |         _print_result(sol.solution(rawInput));
+      |                                    ^~~~~~~~
+      |                                    |
+      |                                    std::string {aka std::__cxx11::basic_string<char>}
+test_sfinae.cpp:13:22: note:   initializing argument 1 of 'int Solution::solution(int)'
+   13 |     int solution(int x) {
+      |                  ~~~~^
+
+Compiling Java...
+Running Java
+OUT: 10
+
+ERR: 

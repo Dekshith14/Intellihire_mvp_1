@@ -1,0 +1,4 @@
+Total Questions: 10
+Selected Questions: 2
+Q: Tell me about a time when you had to debug a compl | Candidate Answer: True
+Q: What are the fundamental principles of Object-Orie | Candidate Answer: True

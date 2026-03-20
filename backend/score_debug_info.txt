@@ -1,0 +1,15 @@
+--- Question 0 ---
+Type: technical
+Difficulty: easy
+Ideal Answer/Rubric: {'key_concepts': ['primitive data types', 'reference data types', 'type casting'], 'concept_weights': [40, 30, 30], 'evaluation_guide': "Credit alternative phrasings such as 'basic data types' or 'fundamental data types'"}
+Candidate Answer: [Initial Answer]
+you know that two types of data types number one primitive data type non primitive data and primitive data types we have in hello in short long flute etc but in non primitive data types we have friends swing swing we have
+
+[Follow-up 1]
+introduce is to introducing to int is used to integer characters like 5:10 15 20 25 and etcetera all the integers values are come into the int data type while other hand double double refers to a 64 bit used for decimal values
+
+[Follow-up 2]
+we can handle this using long data type like example assigning long A variable name is equals to 2147483 647 we can handle that with long we have long data type in the primitive data types
+AI Score: 80
+AI Feedback: The candidate demonstrated a good understanding of primitive data types, including int and double, and provided examples of their usage. They also mentioned non-primitive data types, but did not elaborate on them. Additionally, they touched on the concept of using long data type for larger integer values, which shows some understanding of type casting.
+
